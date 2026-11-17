@@ -14,27 +14,45 @@
 ---
 
 ### 🚀 Featured Research
-**[BeliefTrace](https://github.com/AetherMarina/belief-trace)**  
-An experimental cognitive AI research project for extracting structured belief representations from narrative text and tracing their temporal evolution. The framework consists of two core modules:
-* **Belief Model**: A QLoRA/PEFT-based model for multi-label core-belief extraction.
-* **Longitudinal Belief Graph**: A temporal state machine for modeling how inferred beliefs persist, conflict with new evidence, and change state across sequential narratives.
 
-**Research Focus**: Synthetic data augmentation, ablation studies, multi-label evaluation, hallucination tracking, confusion matrix analysis, and paired bootstrap significance testing.
+**[Symbolic Detective](https://github.com/AetherMarina/symbolic-detective)** — *Computational Iconography & Visual Motif Retrieval*
 
-**[Affective-Bridge](https://github.com/AetherMarina/affective-bridge)**  
-A middleware system for affective signal interpretation and affect-aware AI interaction, with a focus on privacy and explainability.
+An open-source research project exploring how computer vision can discover and compare visual motifs across historical artifacts, while distinguishing visual resemblance from historically supported symbolic identity.
+
+**v0.1 — Unknown Motif Finder (Released)**
+
+- Hybrid retrieval combining DINOv2 visual embeddings and OpenCV geometric descriptors
+- Eight-pointed star retrieval case study
+- Artifact-grouped 5-fold cross-validation, error analysis, and robustness evaluation
+- **Hit@1: 0.877 ± 0.121** for the tested hybrid configuration (α=0.25), compared with 0.857 ± 0.074 for DINOv2 alone
+
+**Research Direction:** Investigating how visual properties, historical context, and patterns of transformation can inform hypotheses about symbolic meanings and functions — and, ultimately, what the evolution of human-made symbols might reveal about human cognition.
+
+**[BeliefTrace](https://github.com/AetherMarina/belief-trace)** — *Cognitive AI & Longitudinal Belief Modeling*
+
+An experimental framework for extracting structured belief representations from narrative text and tracking their evolution over time.
+
+- **Belief Model:** QLoRA/PEFT-based multi-label core-belief extraction
+- **Longitudinal Belief Graph:** Temporal modeling of belief persistence, conflicting evidence, and state transitions
+- **Research Methods:** Synthetic data augmentation, ablation studies, multi-label evaluation, hallucination analysis, and statistical testing
+
+**[Affective-Bridge](https://github.com/AetherMarina/affective-bridge)** — *Affective Computing & Human-Centered AI*
+
+A privacy-oriented middleware system for structured affective signal interpretation and affect-aware AI interactions, with an emphasis on explainability.
 
 ---
 
 ### 🧭 Current Explorations
 
-My research explores how machine learning can uncover and reason over complex patterns across **visual, cognitive, affective, and temporal data**.
+My independent research explores how machine learning can discover and reason over patterns across **visual, cognitive, affective, and temporal data**.
 
-I am currently exploring **computer vision and computational iconography**, including visual representation learning, motif retrieval, and fine-grained geometric discrimination, with longer-term interest in connecting visual evidence with historical context, knowledge graphs, and grounded AI reasoning.
+Current directions include:
 
-In parallel, I continue exploring **human-centered and cognitive AI**, including affective modeling, longitudinal representations of beliefs and internal state, and graph-based approaches to understanding how patterns evolve across time and context.
+- **Computational Iconography:** Fine-grained visual motif discrimination, contextual identity, and evidence-grounded symbolic interpretation.
+- **Cognitive AI:** Longitudinal belief representations, cognitive architectures, and models of internal state and decision-making.
+- **Neuro-Symbolic Research:** Exploring how learned representations, structured knowledge, and explicit reasoning can complement one another.
 
-Across these directions, I am particularly interested in systems that combine **representation learning, structured knowledge, explainability, and human interpretation** rather than treating perception or reasoning as isolated problems.
+Across these directions, I am particularly interested in systems that combine **representation learning, structured knowledge, explainability, and human interpretation**.
 
 ---
 
