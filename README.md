@@ -15,18 +15,19 @@
 
 ### 🚀 Featured Research
 
-**[Symbolic Detective](https://github.com/AetherMarina/symbolic-detective)** — *Computational Iconography & Visual Motif Retrieval*
+[**Symbolic Detective**](https://github.com/AetherMarina/symbolic-detective) — *Computational Iconography & Visual Motif Analysis*
 
-An open-source research project exploring how computer vision can discover and compare visual motifs across historical artifacts, while distinguishing visual resemblance from historically supported symbolic identity.
+An open-source research project exploring visual motifs across historical artifacts through computer vision, with a longer-term focus on symbolic identity and cultural evolution.
 
-**v0.1 — Unknown Motif Finder (Released)**
+**v0.2 — Related Motif Discrimination**
 
-- Hybrid retrieval combining DINOv2 visual embeddings and OpenCV geometric descriptors
-- Eight-pointed star retrieval case study
-- Artifact-grouped 5-fold cross-validation, error analysis, and robustness evaluation
-- **Hit@1: 0.877 ± 0.121** for the tested hybrid configuration (α=0.25), compared with 0.857 ± 0.074 for DINOv2 alone
+- Six-class motif classification, visual retrieval, and experimental unknown-query rejection
+- DINOv2 vs. hybrid geometric representations, feature ablation, and robustness evaluation
+- Independent validation on 105 unseen artifacts with paired bootstrap uncertainty analysis
 
-**Research Direction:** Investigating how visual properties, historical context, and patterns of transformation can inform hypotheses about symbolic meanings and functions — and, ultimately, what the evolution of human-made symbols might reveal about human cognition.
+**Key Finding:** DINOv2-only performed better in observed top-1 retrieval across both held-out datasets; classification superiority remained inconclusive.
+
+**Research Direction:** Exploring how visual patterns, historical context, and symbolic transformations might reveal underlying cognitive processes.
 
 **[BeliefTrace](https://github.com/AetherMarina/belief-trace)** — *Cognitive AI & Longitudinal Belief Modeling*
 
